@@ -1344,6 +1344,22 @@
       "supportedVersions": ["1.7"],
       "uploadDate": "2026-11-10T00:00:00.000Z",
       "workshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3837322529"
+    },
+    {
+      "steamWorkshopId": "3850058781",
+      "slug": "move-together",
+      "name": "Move Together",
+      "description": "When several drafted colonists receive the same group \"Go here\" order, faster pawns walk at the pace of the slowest one. Each drafted pawn gets a \"Move together\" toggle (on by default). Pawns with it off still receive the order but neither slow down nor set the group's pace. Giving a pawn a separate order releases it from the group. Only drafted group move orders are affected.",
+      "previewImage": {
+        "src": "/mods/3850058781/preview.webp",
+        "alt": "Preview artwork for Move Together",
+        "width": 640,
+        "height": 360
+      },
+      "tags": ["gameplay"],
+      "supportedVersions": ["1.7"],
+      "uploadDate": "2026-12-03T00:00:00.000Z",
+      "workshopUrl": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850058781"
     }
   ]
 }
